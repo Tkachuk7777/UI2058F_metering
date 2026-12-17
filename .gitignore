@@ -1,8 +1,21 @@
+# Python
 __pycache__/
 *.py[cod]
-venv/
+*.egg-info/
 .venv/
-*.log
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Отчёты и бинарные артефакты
+report/*
+!report/.gitkeep
 *.csv
-*.bin
 *.xlsx
+*.bin
+
+# Aider
+.aider*
