@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
+![GUI](https://img.shields.io/badge/GUI-Tkinter-3776AB)
+![Status](https://img.shields.io/badge/status-production--ready-brightgreen)
+![Protocol](https://img.shields.io/badge/protocol-reverse--engineered-orange)
+
 # UI2058F и UI2058E — измерители гармоник (GUI)
 
 > Графическая программа для работы с измерителями гармоник **UI2058F** и **UI2058E** через RS-485 (COM/USB) или Ethernet (Moxa NPort, обычно порт 4001 или 61000). Снимает напряжение, ток, мощность, PF и частоту, раскладывает ток на 40 гармоник, считает THD и фазовые углы, экспортирует в CSV и Excel.
